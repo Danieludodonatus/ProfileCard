@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Profile Card</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <article data-testid="test-profile-card" class="profile-card">
+    <figure class="profile-avatar">
+      <img 
+        src="img.jpg" 
+        alt="User avatar" 
+        data-testid="test-user-avatar"
+      />
+      <figcaption>
+        <input type="file" id="avatarUpload" accept="image/*" class="avatar-upload" />
+        <label for="avatarUpload" class="upload-label">Change Avatar</label>
+      </figcaption>
+    </figure>
+
+    <section class="profile-content">
+      <header>
+        <h2 data-testid="test-user-name">Daniel Donatus</h2>
+      </header>
+
+      <p data-testid="test-user-bio">
+        Frontend developer passionate about crafting clean, responsive web interfaces and sharing knowledge with the tech community.
+      </p>
+
+      <p class="time">
+        Current Time: <span data-testid="test-user-time"></span>
+      </p>
+
+      <nav data-testid="test-user-social-links" aria-label="Social Links">
+        <ul>
+          <li><a href="https://x.com/Dan_Devps?t=vkQtZ-qrYAco83VC13R5qQ&s=09" target="_blank"  data-testid="test-user-social-twitter">Twitter</a></li>
+          <li><a href="https://github.com/Danieludodonatus" target="_blank"  data-testid="test-user-social-github">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/daniel-donatus-61674837b?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" rel=" data-testid="test-user-social-linkedin">LinkedIn</a></li>
+        </ul>
+      </nav>
+
+      <section data-testid="test-user-hobbies" aria-label="Hobbies">
+        <h3>Hobbies</h3>
+        <ul>
+          <li>Coding</li>
+          <li>Watching football</li>
+          <li>Reading tech blogs</li>
+        </ul>
+      </section>
+
+      <section data-testid="test-user-dislikes" aria-label="Dislikes">
+        <h3>Dislikes</h3>
+        <ul>
+          <li>Slow internet</li>
+          <li>Messy code</li>
+          <li>Procrastination</li>
+        </ul>
+      </section>
+    </section>
+  </article>
+
+  <script src="script.js"></script>
+</body>
+</html>
